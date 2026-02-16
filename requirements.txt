@@ -1,0 +1,2 @@
+# Most scripts use standard library only
+# Optional: python-registry for offline hive parsing
